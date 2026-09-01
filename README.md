@@ -132,6 +132,7 @@ AI tools for sales automation, lead generation, email outreach, and CRM manageme
 - [Lavender](https://lavender.ai) — AI email coaching that helps sales reps write better emails.
 - [Instantly.ai](https://instantly.ai) — Cold email infrastructure with unlimited accounts and AI warmup.
 - [HubSpot AI](https://hubspot.com) — CRM platform with AI-powered sales and marketing tools.
+- [Hermes](https://www.buildwithhermes.com) — White-label AI voice agents for inbound answering and outbound calls, with built-in CRM and campaign tracking. From $149/mo.
 - **[implo.ai — Trade Email Follow-Up System](https://implo.ai)** — Automated email follow-up sequence for trades and service businesses. Prompt pack with templates included.
 
 ### AI Customer Support & Chatbots
