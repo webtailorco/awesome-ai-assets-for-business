@@ -117,6 +117,7 @@ Tools for AI-powered marketing, content generation, social media management, SEO
 - [Copy.ai](https://copy.ai) — AI-powered marketing copy and content generation platform.
 - [Jasper](https://jasper.ai) — Enterprise AI content platform for marketing teams and brand voice.
 - [Canva Magic Studio](https://canva.com) — AI-powered design, image generation, and content creation suite.
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) — Create a menu-poster draft using a reference product photo and share the workflow on a branded customer page.
 - [Descript](https://descript.com) — AI video and podcast editing with transcription and screen recording.
 - [Buffer](https://buffer.com) — Social media scheduling with AI-powered content suggestions.
 - [Surfer SEO](https://surferseo.com) — AI-powered SEO content optimization and keyword research.
