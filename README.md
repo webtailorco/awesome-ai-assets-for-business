@@ -103,6 +103,7 @@ Pre-configured custom GPT setups, AI agent configurations, and MCP server kits f
 | [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) | Curated list of AI agents, frameworks, and autonomous agent tools. | Open Source |
 | [CrewAI](https://crewai.com) | Framework for orchestrating role-playing AI agents for complex business tasks. | Framework |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Open-source autonomous AI agent framework. | Open Source |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Productivity |
 
 **Want a custom GPT kit ready to deploy for your specific business?** → **[Browse Custom GPT Kits on implo.ai](https://implo.ai)**
 
