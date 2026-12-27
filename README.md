@@ -119,6 +119,7 @@ Tools for AI-powered marketing, content generation, social media management, SEO
 - [Canva Magic Studio](https://canva.com) — AI-powered design, image generation, and content creation suite.
 - [Descript](https://descript.com) — AI video and podcast editing with transcription and screen recording.
 - [Buffer](https://buffer.com) — Social media scheduling with AI-powered content suggestions.
+- [Sofia](https://www.sofia-post.com/en) — Small businesses can send a photo via WhatsApp, review an AI-generated caption and schedule the post across social networks.
 - [Surfer SEO](https://surferseo.com) — AI-powered SEO content optimization and keyword research.
 - [Frase](https://frase.io) — AI content optimization and SERP analysis for SEO-focused content.
 - **[implo.ai — 30-Day Social Content Engine](https://implo.ai)** — Generate a full month of social media content from a single input. Prompt pack with guide included.
